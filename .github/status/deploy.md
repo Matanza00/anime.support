@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-11-29T09:31:28Z
-- Commit: 27d60c9
-- Run: https://github.com/Matanza00/anime.support/actions/runs/46247428538
+- When: 2026-11-29T12:20:02Z
+- Commit: 3f322a2
+- Run: https://github.com/Matanza00/anime.support/actions/runs/46261494628
 
 ```
 + /anime/oishinbo/__next._tree.txt
@@ -25,11 +25,11 @@
 + /anime/predator-witches/__next._tree.txt
 + /anime/dragon-s-dogma/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3224 assets
-Uploaded 2000 of 3224 assets
-Uploaded 3000 of 3224 assets
-Uploaded 3224 of 3224 assets
-✨ Success! Uploaded 3224 files (2464 already uploaded) (6.86 sec)
+Uploaded 1000 of 3238 assets
+Uploaded 2000 of 3238 assets
+Uploaded 3000 of 3238 assets
+Uploaded 3238 of 3238 assets
+✨ Success! Uploaded 3238 files (2464 already uploaded) (6.91 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (11.06 sec)
-Deployed anime-support triggers (0.92 sec)
+Uploaded anime-support (10.75 sec)
+Deployed anime-support triggers (0.94 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 9ebef5f4-e65d-406a-a8c0-85086e9d1287
+Current Version ID: b32fb244-99f7-498d-b95d-ec65465b06cc
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 344 URLs → HTTP 200 (accepted)
+IndexNow: submitted 342 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-11-29T09:29:59.936Z
+Live site marked as built from content up to 2026-11-29T12:18:37.359Z
 
  ⛅️ wrangler 4.158.0 (update available 4.169.1)
 ───────────────────────────────────────────────
