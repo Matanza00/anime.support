@@ -1,35 +1,35 @@
 # Last deploy: success
 
-- When: 2026-11-30T14:19:41Z
-- Commit: 3b3d6d3
-- Run: https://github.com/Matanza00/anime.support/actions/runs/46437324955
+- When: 2026-11-30T16:19:33Z
+- Commit: eb3aa68
+- Run: https://github.com/Matanza00/anime.support/actions/runs/46460184487
 
 ```
-+ /anime/dark-machine-the-animation/__next._tree.txt
-+ /anime/mach-gogogo/__next._tree.txt
-+ /anime/battle-spirits/__next._tree.txt
-+ /anime/macross-frontier/__next._tree.txt
-+ /anime/origami-ninja-koyan-kintele/__next._tree.txt
-+ /anime/stay-low-profile-sect-chief/__next._tree.txt
-+ /anime/code-geass-hoshi-oi-no-aspal/__next._tree.txt
-+ /anime/ocha-ken-chobitto-monogatari/__next._tree.txt
-+ /anime/the-one-later-on/__next._tree.txt
-+ /anime/killer-shark-in-another-world/__next._tree.txt
-+ /anime/leviathan/__next._tree.txt
-+ /anime/oyatsushiba/__next._tree.txt
-+ /anime/are-you-a-landmine-chihara-san/__next._tree.txt
-+ /anime/umineko-when-they-cry/__next._tree.txt
-+ /anime/wo-cong-zhu-tian-wan-jie-guilai/__next._tree.txt
-+ /anime/bocchi-the-rock-hoshi-no-ashiato/__next._tree.txt
-+ /anime/pie-no-mi-oshi-no-mori-e-youkoso/__next._tree.txt
-+ /anime/my-girlfriend-s-friend-mini-anime/__next._tree.txt
-+ /anime/yu-gi-oh-card-game-the-chronicles/__next._tree.txt
++ /anime/visual-novel/__next._tree.txt
++ /anime/japan-as-viewed-by-17-creators/__next._tree.txt
++ /anime/speed-racer/__next._tree.txt
++ /anime/duel-masters/__next._tree.txt
++ /anime/mobgao-reijo/__next._tree.txt
++ /anime/reborn-as-a-space-mercenary/__next._tree.txt
++ /anime/berserk-of-gluttony-season-2/__next._tree.txt
++ /anime/galactic-gale-baxinger/__next._tree.txt
++ /anime/tamagotchi/__next._tree.txt
++ /anime/jirai-nan-desu-ka-chihara-san/__next._tree.txt
++ /anime/kurumizawa-s-folly/__next._tree.txt
++ /anime/omniscient-reader-s-viewpoint/__next._tree.txt
++ /news/how-manga-becomes-anime-adaptation-explained/__next._tree.txt
++ /anime/the-eternal-supreme-li-yunxiao/__next._tree.txt
++ /anime/maomao-no-hitorigoto-3rd-season/__next._tree.txt
++ /anime/a-royal-rebound/__next._tree.txt
++ /anime/jk-dark-summoner-to-deki-dei-nai/__next._tree.txt
++ /anime/lycoris-recoil-shinsaku-animation/__next._tree.txt
++ /anime/tora-tsugumi/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3306 assets
-Uploaded 2000 of 3306 assets
-Uploaded 3000 of 3306 assets
-Uploaded 3306 of 3306 assets
-✨ Success! Uploaded 3306 files (2532 already uploaded) (8.35 sec)
+Uploaded 1000 of 3330 assets
+Uploaded 2000 of 3330 assets
+Uploaded 3000 of 3330 assets
+Uploaded 3330 of 3330 assets
+✨ Success! Uploaded 3330 files (2544 already uploaded) (8.97 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (13.78 sec)
-Deployed anime-support triggers (2.57 sec)
+Uploaded anime-support (15.47 sec)
+Deployed anime-support triggers (2.41 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: e1bba3b3-0450-4054-81e2-a85beab3ecab
+Current Version ID: 84fae370-58c4-4295-8565-3d92b898c5b5
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 345 URLs → HTTP 200 (accepted)
+IndexNow: submitted 350 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-11-30T14:18:16.981Z
+Live site marked as built from content up to 2026-11-30T16:18:12.223Z
 
  ⛅️ wrangler 4.158.0 (update available 4.169.1)
 ───────────────────────────────────────────────
