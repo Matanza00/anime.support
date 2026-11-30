@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-11-30T03:58:42Z
-- Commit: 1300ee6
-- Run: https://github.com/Matanza00/anime.support/actions/runs/46348625001
+- When: 2026-11-30T08:19:43Z
+- Commit: 9fe2c06
+- Run: https://github.com/Matanza00/anime.support/actions/runs/46380429503
 
 ```
 + /anime/dark-machine-the-animation/__next._tree.txt
@@ -25,11 +25,11 @@
 + /anime/my-girlfriend-s-friend-mini-anime/__next._tree.txt
 + /anime/yu-gi-oh-card-game-the-chronicles/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3280 assets
-Uploaded 2000 of 3280 assets
-Uploaded 3000 of 3280 assets
-Uploaded 3280 of 3280 assets
-✨ Success! Uploaded 3280 files (2510 already uploaded) (10.93 sec)
+Uploaded 1000 of 3294 assets
+Uploaded 2000 of 3294 assets
+Uploaded 3000 of 3294 assets
+Uploaded 3294 of 3294 assets
+✨ Success! Uploaded 3294 files (2526 already uploaded) (10.77 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (16.05 sec)
-Deployed anime-support triggers (1.40 sec)
+Uploaded anime-support (15.62 sec)
+Deployed anime-support triggers (1.75 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: e016a296-271f-46ae-915d-dd264cb1a9b7
+Current Version ID: f65167bd-d411-46ad-872b-44c2bc2ff338
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 290 URLs → HTTP 200 (accepted)
+IndexNow: submitted 73 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-11-30T03:57:10.366Z
+Live site marked as built from content up to 2026-11-30T08:18:21.352Z
 
  ⛅️ wrangler 4.158.0 (update available 4.169.1)
 ───────────────────────────────────────────────
