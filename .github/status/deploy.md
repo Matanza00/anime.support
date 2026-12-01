@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-01T16:20:27Z
-- Commit: df9202b
-- Run: https://github.com/Matanza00/anime.support/actions/runs/46689382278
+- When: 2026-12-01T18:10:04Z
+- Commit: ae73cf6
+- Run: https://github.com/Matanza00/anime.support/actions/runs/46710685768
 
 ```
 + /anime/visual-novel/__next._tree.txt
@@ -25,11 +25,11 @@
 + /anime/duel-masters-pure-play-s/__next._tree.txt
 + /anime/wound-bandage/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3422 assets
-Uploaded 2000 of 3422 assets
-Uploaded 3000 of 3422 assets
-Uploaded 3422 of 3422 assets
-✨ Success! Uploaded 3422 files (2614 already uploaded) (12.91 sec)
+Uploaded 1000 of 3420 assets
+Uploaded 2000 of 3420 assets
+Uploaded 3000 of 3420 assets
+Uploaded 3420 of 3420 assets
+✨ Success! Uploaded 3420 files (2616 already uploaded) (13.54 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (19.64 sec)
-Deployed anime-support triggers (2.61 sec)
+Uploaded anime-support (18.99 sec)
+Deployed anime-support triggers (1.70 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 71543499-00d3-4429-8cd8-9e858204c600
+Current Version ID: b750520e-90d8-433e-bee3-087429575599
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 79 URLs → HTTP 200 (accepted)
+IndexNow: submitted 358 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-01T16:18:37.502Z
+Live site marked as built from content up to 2026-12-01T18:08:22.568Z
 
  ⛅️ wrangler 4.158.0 (update available 4.170.0)
 ───────────────────────────────────────────────
