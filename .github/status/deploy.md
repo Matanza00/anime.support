@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-02T12:19:42Z
-- Commit: d789eff
-- Run: https://github.com/Matanza00/anime.support/actions/runs/46879621472
+- When: 2026-12-02T16:20:18Z
+- Commit: f603622
+- Run: https://github.com/Matanza00/anime.support/actions/runs/46924194317
 
 ```
 + /anime/lulumiru/__next._tree.txt
@@ -25,11 +25,11 @@
 + /anime/wo-cong-zhu-tian-wan-jie-guilai/__next._tree.txt
 + /anime/bocchi-the-rock-hoshi-no-ashiato/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3475 assets
-Uploaded 2000 of 3475 assets
-Uploaded 3000 of 3475 assets
-Uploaded 3475 of 3475 assets
-✨ Success! Uploaded 3475 files (2645 already uploaded) (11.15 sec)
+Uploaded 1000 of 3478 assets
+Uploaded 2000 of 3478 assets
+Uploaded 3000 of 3478 assets
+Uploaded 3478 of 3478 assets
+✨ Success! Uploaded 3478 files (2654 already uploaded) (15.13 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (21.26 sec)
-Deployed anime-support triggers (3.63 sec)
+Uploaded anime-support (22.50 sec)
+Deployed anime-support triggers (3.66 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: c45df836-e001-4133-a211-9d9131e786e7
+Current Version ID: a3f59bea-2fd9-4ec6-a802-9dfea27d2554
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 72 URLs → HTTP 200 (accepted)
+IndexNow: submitted 74 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-02T12:18:24.366Z
+Live site marked as built from content up to 2026-12-02T16:18:25.961Z
 
  ⛅️ wrangler 4.158.0 (update available 4.170.0)
 ───────────────────────────────────────────────
