@@ -1,11 +1,10 @@
 # Last deploy: success
 
-- When: 2026-12-04T01:46:31Z
-- Commit: 97b69bd
-- Run: https://github.com/Matanza00/anime.support/actions/runs/47245556336
+- When: 2026-12-04T02:25:13Z
+- Commit: 02a8d9e
+- Run: https://github.com/Matanza00/anime.support/actions/runs/47250434734
 
 ```
-+ /anime/ijihaji/__next._tree.txt
 + /anime/raised-by-demons-panda-li/__next._tree.txt
 + /anime/evangelion-shinsaku-series/__next._tree.txt
 + /anime/megane-tokidoki-yankee-kun/__next._tree.txt
@@ -25,11 +24,12 @@
 + /anime/made-in-abyss-awakening-mystery/__next._tree.txt
 + /news/anime-announcement-terms-key-visual-pv-teaser/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3565 assets
-Uploaded 2000 of 3565 assets
-Uploaded 3000 of 3565 assets
-Uploaded 3565 of 3565 assets
-✨ Success! Uploaded 3565 files (2719 already uploaded) (12.43 sec)
+Uploaded 1000 of 3588 assets
+Uploaded 2000 of 3588 assets
+Uploaded 2003 of 3588 assets
+Uploaded 3003 of 3588 assets
+Uploaded 3588 of 3588 assets
+✨ Success! Uploaded 3588 files (2732 already uploaded) (16.38 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (18.98 sec)
-Deployed anime-support triggers (1.16 sec)
+Uploaded anime-support (21.60 sec)
+Deployed anime-support triggers (5.14 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 11a9f2d7-80f2-4e05-a612-55136b49bc88
+Current Version ID: 76bfcea7-833f-4128-af93-6182559e4d2b
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 308 URLs → HTTP 200 (accepted)
+IndexNow: submitted 369 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-04T01:44:53.354Z
+Live site marked as built from content up to 2026-12-04T02:23:31.036Z
 
  ⛅️ wrangler 4.158.0 (update available 4.171.0)
 ───────────────────────────────────────────────
