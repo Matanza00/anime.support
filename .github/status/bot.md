@@ -1,9 +1,27 @@
 # Last bot run: success
 
-- When: 2026-12-05T20:35:50Z
-- Trigger: schedule
-- Run: https://github.com/Matanza00/anime.support/actions/runs/47566314884
+- When: 2026-12-05T22:18:00Z
+- Trigger: workflow_dispatch
+- Run: https://github.com/Matanza00/anime.support/actions/runs/47576039543
 
 ```
-Task: none
+Task: collect-and-publish
+[05/12/2026, 22:17:51] Anime News Network: 0 new of 43 recent
+[05/12/2026, 22:17:52] Crunchyroll News: 2 new of 21 recent
+[05/12/2026, 22:17:53] MyAnimeList News: 0 new of 8 recent
+[05/12/2026, 22:17:53] Anime Corner: unchanged
+[05/12/2026, 22:17:53] Anime UK News: unchanged
+[05/12/2026, 22:17:55] Collect done: 2 new headlines
+[05/12/2026, 22:17:56] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
+[05/12/2026, 22:17:56] Free AI models available: particle-ai/particle-1:free, baidu/ernie-5.5-flash-preview:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free, ~recursive/flint-latest:free
+[05/12/2026, 22:17:57] WARN Free model particle-ai/particle-1:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[05/12/2026, 22:17:57] WARN Free model baidu/ernie-5.5-flash-preview:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[05/12/2026, 22:17:57] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
+[05/12/2026, 22:17:58] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[05/12/2026, 22:17:58] WARN Free model nvidia/nemotron-3-ultra-550b-a55b:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[05/12/2026, 22:17:59] WARN Free model ~recursive/flint-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[05/12/2026, 22:17:59] WARN Draft failed for "Demon Slayer: Kimetsu no Yaiba Infinity Castle I Deluxe Edition Blu-ray Launches on February 23": AI_UNAVAILABLE: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+[05/12/2026, 22:17:59] Draft done: 0 new articles
+[05/12/2026, 22:18:00] Articles in the database: 96 draft, 338 published
+[05/12/2026, 22:18:00] Publish: the live site is up to date (built 2026-12-05T18:18:15.467Z)
 ```
