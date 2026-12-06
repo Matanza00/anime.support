@@ -1,35 +1,35 @@
 # Last deploy: success
 
-- When: 2026-12-06T01:45:58Z
-- Commit: 8e6ba2d
-- Run: https://github.com/Matanza00/anime.support/actions/runs/47594345169
+- When: 2026-12-06T02:22:47Z
+- Commit: eeedd45
+- Run: https://github.com/Matanza00/anime.support/actions/runs/47597458067
 
 ```
-+ /anime/ixis/__next._tree.txt
-+ /anime/sss-class-revival-hunter/__next._tree.txt
-+ /anime/lulumiru/__next._tree.txt
-+ /anime/dark-machine-the-animation/__next._tree.txt
-+ /anime/mach-gogogo/__next._tree.txt
-+ /anime/oishinbo/__next._tree.txt
-+ /anime/bride-of-the-barrier-master/__next._tree.txt
-+ /anime/mameshiba/__next._tree.txt
-+ /anime/penguindrum/__next._tree.txt
-+ /anime/bakuso-kyodai-let-s-go/__next._tree.txt
-+ /anime/code-geass-star-chaser-aspal/__next._tree.txt
-+ /anime/girl-meets-cakeboy/__next._tree.txt
-+ /anime/tamagotchi/__next._tree.txt
-+ /anime/hatsune-miku/__next._tree.txt
-+ /anime/koiseyo-mayakashi-tenshi-domo/__next._tree.txt
-+ /anime/made-in-abyss-mezameru-shinpi/__next._tree.txt
-+ /anime/oyatsushiba/__next._tree.txt
-+ /anime/akuyaku-reijou-no-naka-no-hito/__next._tree.txt
++ /anime/i-m-looking-for-a-zombie/__next._tree.txt
++ /anime/oriental-martial-academy/__next._tree.txt
++ /anime/isekai-douraku-ni-akitara/__next._tree.txt
++ /anime/visual-novel/__next._tree.txt
++ /anime/japan-as-viewed-by-17-creators/__next._tree.txt
++ /anime/nisemono-no-renkinjutsushi/__next._tree.txt
++ /anime/battle-spirits/__next._tree.txt
++ /anime/macross-frontier/__next._tree.txt
++ /anime/origami-ninja-koyan-kintele/__next._tree.txt
++ /anime/stay-low-profile-sect-chief/__next._tree.txt
++ /anime/code-geass-hoshi-oi-no-aspal/__next._tree.txt
++ /anime/galactic-gale-baxinger/__next._tree.txt
++ /anime/smile/__next._tree.txt
++ /anime/allure-of-the-warring-goddess/__next._tree.txt
++ /anime/killer-shark-in-another-world/__next._tree.txt
++ /anime/leviathan/__next._tree.txt
++ /anime/omniscient-reader-s-viewpoint/__next._tree.txt
++ /news/how-manga-becomes-anime-adaptation-explained/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3744 assets
-Uploaded 2000 of 3744 assets
-Uploaded 3000 of 3744 assets
-Uploaded 3094 of 3744 assets
-Uploaded 3744 of 3744 assets
-✨ Success! Uploaded 3744 files (2870 already uploaded) (10.69 sec)
+Uploaded 1000 of 3763 assets
+Uploaded 2000 of 3763 assets
+Uploaded 3000 of 3763 assets
+Uploaded 3111 of 3763 assets
+Uploaded 3763 of 3763 assets
+✨ Success! Uploaded 3763 files (2875 already uploaded) (10.03 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (15.11 sec)
-Deployed anime-support triggers (1.28 sec)
+Uploaded anime-support (14.49 sec)
+Deployed anime-support triggers (1.15 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 968e6d06-fc45-423e-b7ca-898620a9cb4f
+Current Version ID: 39d83625-e080-4fa2-9f31-1d1b0c673eda
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 389 URLs → HTTP 200 (accepted)
+IndexNow: submitted 391 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-06T01:44:49.778Z
+Live site marked as built from content up to 2026-12-06T02:21:37.610Z
 
  ⛅️ wrangler 4.158.0 (update available 4.171.0)
 ───────────────────────────────────────────────
