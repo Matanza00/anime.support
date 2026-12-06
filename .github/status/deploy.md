@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-06T04:23:54Z
-- Commit: ad492b4
-- Run: https://github.com/Matanza00/anime.support/actions/runs/47607479628
+- When: 2026-12-06T09:33:12Z
+- Commit: 57a2a83
+- Run: https://github.com/Matanza00/anime.support/actions/runs/47633297760
 
 ```
 + /anime/i-m-looking-for-a-zombie/__next._tree.txt
@@ -24,12 +24,12 @@
 + /anime/omniscient-reader-s-viewpoint/__next._tree.txt
 + /news/how-manga-becomes-anime-adaptation-explained/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3768 assets
-Uploaded 2000 of 3768 assets
-Uploaded 3000 of 3768 assets
-Uploaded 3116 of 3768 assets
-Uploaded 3768 of 3768 assets
-✨ Success! Uploaded 3768 files (2882 already uploaded) (14.06 sec)
+Uploaded 1000 of 3770 assets
+Uploaded 2000 of 3770 assets
+Uploaded 2117 of 3770 assets
+Uploaded 3117 of 3770 assets
+Uploaded 3770 of 3770 assets
+✨ Success! Uploaded 3770 files (2892 already uploaded) (12.66 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (19.52 sec)
-Deployed anime-support triggers (1.36 sec)
+Uploaded anime-support (17.62 sec)
+Deployed anime-support triggers (1.74 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 6a7a1f9a-7269-4398-8f35-ef669b051b16
+Current Version ID: 123c5993-9b77-41e9-acfc-c0c4a62a7335
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 392 URLs → HTTP 200 (accepted)
+IndexNow: submitted 385 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-06T04:22:13.992Z
+Live site marked as built from content up to 2026-12-06T09:31:26.598Z
 
  ⛅️ wrangler 4.158.0 (update available 4.171.0)
 ───────────────────────────────────────────────
