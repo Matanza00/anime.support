@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-07T06:20:04Z
-- Commit: 1198849
-- Run: https://github.com/Matanza00/anime.support/actions/runs/47762611326
+- When: 2026-12-07T10:35:36Z
+- Commit: 9acad9b
+- Run: https://github.com/Matanza00/anime.support/actions/runs/47800998700
 
 ```
 + /anime/akane-banashi-2nd-season/__next._tree.txt
@@ -24,12 +24,12 @@
 + /anime/made-in-abyss-mezameru-shinpi/__next._tree.txt
 + /anime/oyatsushiba/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3834 assets
-Uploaded 2000 of 3834 assets
-Uploaded 3000 of 3834 assets
-Uploaded 3164 of 3834 assets
-Uploaded 3834 of 3834 assets
-✨ Success! Uploaded 3834 files (2950 already uploaded) (12.38 sec)
+Uploaded 1000 of 3832 assets
+Uploaded 2000 of 3832 assets
+Uploaded 3000 of 3832 assets
+Uploaded 3162 of 3832 assets
+Uploaded 3832 of 3832 assets
+✨ Success! Uploaded 3832 files (2952 already uploaded) (11.56 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,21 +38,21 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (17.31 sec)
-Deployed anime-support triggers (1.36 sec)
+Uploaded anime-support (17.16 sec)
+Deployed anime-support triggers (1.48 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 3527e662-c698-43e6-af7f-98ce23541ea0
+Current Version ID: ab621643-bfe5-4706-87ce-cafcdaf899c7
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 398 URLs → HTTP 200 (accepted)
+IndexNow: submitted 389 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-07T06:18:14.321Z
+Live site marked as built from content up to 2026-12-07T10:34:11.553Z
 
- ⛅️ wrangler 4.158.0 (update available 4.171.0)
+ ⛅️ wrangler 4.158.0 (update available 4.171.1)
 ───────────────────────────────────────────────
 🌀 Creating the secret for the Worker "anime-support"
 Cloudflare timer: on
