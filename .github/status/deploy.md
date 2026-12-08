@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-08T01:50:53Z
-- Commit: 2ec427e
-- Run: https://github.com/Matanza00/anime.support/actions/runs/47964622957
+- When: 2026-12-08T02:31:09Z
+- Commit: 18418b4
+- Run: https://github.com/Matanza00/anime.support/actions/runs/47969605679
 
 ```
 + /anime/taiko-no-tatsujin-2022/__next._tree.txt
@@ -24,12 +24,12 @@
 + /anime/jirai-nan-desu-ka-chihara-san/__next._tree.txt
 + /anime/kurumizawa-s-folly/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 3876 assets
-Uploaded 2000 of 3876 assets
-Uploaded 3000 of 3876 assets
-Uploaded 3193 of 3876 assets
-Uploaded 3876 of 3876 assets
-✨ Success! Uploaded 3876 files (2974 already uploaded) (13.42 sec)
+Uploaded 1000 of 3903 assets
+Uploaded 2000 of 3903 assets
+Uploaded 3000 of 3903 assets
+Uploaded 3211 of 3903 assets
+Uploaded 3903 of 3903 assets
+✨ Success! Uploaded 3903 files (2989 already uploaded) (13.70 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (19.01 sec)
-Deployed anime-support triggers (1.64 sec)
+Uploaded anime-support (19.98 sec)
+Deployed anime-support triggers (1.38 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: f7b82719-89c2-4f4f-a041-06e89fc5a40c
+Current Version ID: 3a8d228e-9aa4-425e-9c1b-fd94c1b78340
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 337 URLs → HTTP 200 (accepted)
+IndexNow: submitted 399 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-08T01:48:57.691Z
+Live site marked as built from content up to 2026-12-08T02:28:57.770Z
 
  ⛅️ wrangler 4.158.0 (update available 4.171.1)
 ───────────────────────────────────────────────
