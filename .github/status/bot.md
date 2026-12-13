@@ -1,45 +1,49 @@
 # Last bot run: success
 
-- When: 2026-12-13T15:09:32Z
-- Trigger: schedule
-- Run: https://github.com/Matanza00/anime.support/actions/runs/49125061728
+- When: 2026-12-13T16:24:18Z
+- Trigger: workflow_dispatch
+- Run: https://github.com/Matanza00/anime.support/actions/runs/49133084707
 
 ```
-Task: catalog
-[13/12/2026, 15:02:03] AniList SUMMER 2026: 144 shows
-[13/12/2026, 15:02:10] AniList FALL 2026: 122 shows
-[13/12/2026, 15:02:14] AniList WINTER 2027: 92 shows
-[13/12/2026, 15:02:25] AniList airing now: 202 shows
-[13/12/2026, 15:02:43] AniList upcoming: 400 shows
-[13/12/2026, 15:02:56] AniList dated premieres: 267 shows
-[13/12/2026, 15:03:05] AniList year 2026: 200 shows
-[13/12/2026, 15:03:14] AniList year 2025: 200 shows
-[13/12/2026, 15:03:23] AniList year 2024: 200 shows
-[13/12/2026, 15:03:27] AniList trending: 100 shows
-[13/12/2026, 15:03:49] AniList most popular: 500 shows
-[13/12/2026, 15:04:02] AniList donghua: 300 shows
-[13/12/2026, 15:04:04] AniList donghua airing: 42 shows
-[13/12/2026, 15:04:13] AniList schedule: 151 episodes in the next 8 days
-[13/12/2026, 15:04:29] Catalog: 2051 shows saved
-[13/12/2026, 15:04:30] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
-[13/12/2026, 15:04:30] Free AI models available: meta/muse-ember-1.1:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free
-[13/12/2026, 15:04:49] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
-[13/12/2026, 15:04:50] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[13/12/2026, 15:04:50] WARN Free model nvidia/nemotron-3-ultra-550b-a55b:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[13/12/2026, 15:04:51] WARN Free model ~recursive/flint-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[13/12/2026, 15:04:51] WARN Free model recursive/flint-v1.1:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[13/12/2026, 15:04:51] WARN Summary failed for Koisuru (Otome) no Tsukurikata: LLM failed: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-[13/12/2026, 15:05:13] WARN Summary failed for Gochuumon wa Usagi desu ka? Movie: ～We Are Family!～: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:05:33] WARN Summary failed for Otome Game no Heroine de Saikyou Survival: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:05:50] WARN Summary failed for Kizuguchi to Houtai: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:06:05] WARN Summary failed for World End Economica: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:06:32] WARN Summary failed for DEATH STRANDING ISOLATIONS: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:06:54] WARN Summary failed for Ginga Eiyuu Densetsu: Die Neue These (Zoku-hen): LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:07:29] WARN Summary failed for Boku no Suki na Hito ga Suki na Hito: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:07:51] WARN Summary failed for Ore to Yuu-nii!: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:08:10] WARN Summary failed for Kidou Senshi Gundam RG XARX-ZERO: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:08:31] WARN Summary failed for Pen to Wappa to Jijitsukon: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:08:52] WARN Summary failed for Toratsugumi: Tsugumi Project: LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:09:02] WARN Summary failed for Mononoke (Shin Project): LLM failed: Unexpected end of JSON input
-[13/12/2026, 15:09:32] Catalog: 5 new overviews written
+Task: collect-and-publish
+[13/12/2026, 16:17:46] Anime News Network: 2 new of 25 recent
+[13/12/2026, 16:17:47] Crunchyroll News: 1 new of 15 recent
+[13/12/2026, 16:17:48] MyAnimeList News: 2 new of 10 recent
+[13/12/2026, 16:17:48] Anime Corner: 1 new of 11 recent
+[13/12/2026, 16:17:49] Anime UK News: unchanged
+[13/12/2026, 16:17:50] Collect done: 6 new headlines
+[13/12/2026, 16:17:52] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
+[13/12/2026, 16:17:52] Free AI models available: meta/muse-ember-1.1:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free
+[13/12/2026, 16:18:06] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
+[13/12/2026, 16:18:07] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[13/12/2026, 16:18:07] WARN Free model nvidia/nemotron-3-ultra-550b-a55b:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[13/12/2026, 16:18:08] WARN Free model ~recursive/flint-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[13/12/2026, 16:18:08] WARN Free model recursive/flint-v1.1:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[13/12/2026, 16:18:08] WARN Draft failed for "Ultimate Exorcist Kiyoshi TV Anime Announced, Trailer Scheduled for December 19": LLM failed: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+[13/12/2026, 16:18:20] WARN Draft failed for "Experience the World of Detective Conan at Universal Studios Japan in 2027": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:18:36] WARN Draft failed for "Isshiki-san Wants to Know About Love Anime Premieres on January 7, 2027": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:18:49] WARN Draft failed for "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:18:59] WARN Draft failed for "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:19:14] WARN Draft failed for "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:19:25] WARN Draft failed for "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:19:43] WARN Draft failed for "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Tarte Battle Edition Trailer": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:19:56] WARN Draft failed for "Ramen Akaneko Season 2 Anime Adds Two New Cast Members": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:20:10] WARN Draft failed for "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:20:37] WARN Draft failed for "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:20:52] WARN Draft failed for "A Girl & Her Guard Dog Manga Resumes on January 13": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:21:06] WARN Draft failed for "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:21:30] WARN Draft failed for "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:21:45] WARN Draft failed for "Crayon Shin-chan 34th Anime Film Announced for Summer 2027": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:21:57] WARN Draft failed for "The Cat and the Dragon Season 2 Reveals New Trailer, Ending Song, Additional Cast": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:22:17] WARN Draft failed for "YAIBA: Samurai Legend Season 2 Anime Releases Main Trailer": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:22:41] WARN Draft failed for "'Neko to Ryuu 2nd Season' Unveils Additional Cast, Ending Theme, Second Promo": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:23:03] WARN Draft failed for "MAPPA EXPO 15th Anniversary Impressions: Reliving 15 Years of MAPPA in Tokyo": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:23:17] WARN Draft failed for "YAIBA: Samurai Legend Season 2 Reveals Main Trailer, Ending Song by Usada Pekora and HoneyWorks": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:23:38] WARN Draft failed for "Encouragement of Climb Manga Releases 15th Anniversary Commemorative Video": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:23:45] WARN Draft failed for "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:23:57] WARN Draft failed for "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:24:16] WARN Draft failed for "Arcanadea Anime Reveals Three New Cast Members, January 9 Premiere": LLM failed: Unexpected end of JSON input
+[13/12/2026, 16:24:16] Draft done: 0 new articles
+[13/12/2026, 16:24:18] Articles in the database: 110 draft, 378 published
+[13/12/2026, 16:24:18] Publish: the live site is up to date (built 2026-12-13T15:09:48.047Z)
 ```
