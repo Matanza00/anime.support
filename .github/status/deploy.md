@@ -1,35 +1,35 @@
 # Last deploy: success
 
-- When: 2026-12-12T16:11:44Z
-- Commit: e2057ea
-- Run: https://github.com/Matanza00/anime.support/actions/runs/48995252290
+- When: 2026-12-13T00:28:02Z
+- Commit: 44b32ec
+- Run: https://github.com/Matanza00/anime.support/actions/runs/49044830926
 
 ```
-+ /anime/houkago-kitaku-biyori/__next._tree.txt
-+ /anime/blue-archive-anime-pvs/__next._tree.txt
-+ /anime/isekai-tensei-soudouki/__next._tree.txt
-+ /anime/my-girlfriend-s-friend/__next._tree.txt
-+ /anime/ortrans/__next._tree.txt
-+ /anime/taiko-no-tatsujin-2022/__next._tree.txt
-+ /anime/kaiji/__next._tree.txt
-+ /anime/akane-banashi-2nd-season/__next._tree.txt
-+ /anime/ixis/__next._tree.txt
-+ /anime/oriental-martial-academy/__next._tree.txt
-+ /anime/ijihaji/__next._tree.txt
-+ /anime/raised-by-demons-panda-li/__next._tree.txt
-+ /anime/evangelion-shinsaku-series/__next._tree.txt
-+ /anime/mach-gogogo/__next._tree.txt
-+ /anime/oishinbo/__next._tree.txt
-+ /anime/battle-spirits/__next._tree.txt
-+ /anime/macross-frontier/__next._tree.txt
-+ /anime/origami-ninja-koyan-kintele/__next._tree.txt
++ /anime/rokurou-no-daibouken/__next._tree.txt
++ /anime/stella-sora-anime-pvs/__next._tree.txt
++ /anime/himekishi-sama-no-himo/__next._tree.txt
++ /anime/mukashi-wa-yokatta/__next._tree.txt
++ /anime/onaka-ga-guuguu-island/__next._tree.txt
++ /anime/spiritual-realm-walker/__next._tree.txt
++ /anime/isekai-kuimetsu-no-same/__next._tree.txt
++ /anime/umi-ga-hashiru-end-roll/__next._tree.txt
++ /anime/i-m-looking-for-a-zombie/__next._tree.txt
++ /anime/macross-delta/__next._tree.txt
++ /anime/ghost-of-tsushima-legends/__next._tree.txt
++ /anime/lulumiru/__next._tree.txt
++ /anime/dark-machine-the-animation/__next._tree.txt
++ /anime/japan-as-viewed-by-17-creators/__next._tree.txt
++ /anime/nisemono-no-renkinjutsushi/__next._tree.txt
++ /anime/the-bugle-call-song-of-war/__next._tree.txt
++ /anime/duel-masters/__next._tree.txt
++ /anime/mobgao-reijo/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4180 assets
-Uploaded 2000 of 4180 assets
-Uploaded 3000 of 4180 assets
-Uploaded 3386 of 4180 assets
-Uploaded 4180 of 4180 assets
-✨ Success! Uploaded 4180 files (3184 already uploaded) (13.12 sec)
+Uploaded 1000 of 4198 assets
+Uploaded 2000 of 4198 assets
+Uploaded 3000 of 4198 assets
+Uploaded 3401 of 4198 assets
+Uploaded 4198 of 4198 assets
+✨ Success! Uploaded 4198 files (3190 already uploaded) (12.09 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (18.47 sec)
-Deployed anime-support triggers (1.06 sec)
+Uploaded anime-support (17.77 sec)
+Deployed anime-support triggers (0.92 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: d47cf134-4a22-438d-90e4-5ee85cf393a2
+Current Version ID: 1f23241b-1e48-47f2-812e-6cdba91e65db
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 375 URLs → HTTP 200 (accepted)
+IndexNow: submitted 69 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-12T16:10:22.431Z
+Live site marked as built from content up to 2026-12-13T00:25:55.435Z
 
  ⛅️ wrangler 4.158.0 (update available 4.173.1)
 ───────────────────────────────────────────────
