@@ -1,88 +1,44 @@
 # Last bot run: success
 
-- When: 2026-12-14T10:41:26Z
-- Trigger: schedule
-- Run: https://github.com/Matanza00/anime.support/actions/runs/49262351018
+- When: 2026-12-14T12:23:36Z
+- Trigger: workflow_dispatch
+- Run: https://github.com/Matanza00/anime.support/actions/runs/49284318390
 
 ```
-[14/12/2026, 10:18:08] WARN Naruto how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:19:29] Dragon Ball: 38 entries (8 series, 20 films, 1 upcoming)
-[14/12/2026, 10:19:45] WARN Dragon Ball watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:19:58] WARN Dragon Ball where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:20:08] WARN Dragon Ball beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:20:27] WARN Dragon Ball whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:20:42] WARN Dragon Ball how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:21:15] Attack on Titan: 16 entries (7 series, 4 films, 0 upcoming)
-[14/12/2026, 10:21:24] WARN Attack on Titan watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:21:40] WARN Attack on Titan where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:21:58] WARN Attack on Titan beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:22:11] WARN Attack on Titan whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:22:19] WARN Attack on Titan how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:22:37] Demon Slayer: 9 entries (5 series, 2 films, 2 upcoming)
-[14/12/2026, 10:22:53] WARN Demon Slayer watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:23:09] WARN Demon Slayer where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:23:17] WARN Demon Slayer beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:23:30] WARN Demon Slayer whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:23:50] WARN Demon Slayer how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:24:04] Jujutsu Kaisen: 7 entries (3 series, 3 films, 1 upcoming)
-[14/12/2026, 10:24:13] WARN Jujutsu Kaisen watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:24:33] WARN Jujutsu Kaisen where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:24:48] WARN Jujutsu Kaisen beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:25:03] WARN Jujutsu Kaisen whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:25:22] WARN Jujutsu Kaisen how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:26:15] My Hero Academia: 25 entries (12 series, 4 films, 0 upcoming)
-[14/12/2026, 10:26:37] WARN My Hero Academia watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:26:49] WARN My Hero Academia where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:27:09] WARN My Hero Academia beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:27:28] WARN My Hero Academia whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:27:51] WARN My Hero Academia how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:27:54] Death Note: 2 entries (1 series, 0 films, 0 upcoming)
-[14/12/2026, 10:28:15] WARN Death Note watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:28:35] WARN Death Note where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:28:54] WARN Death Note beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:29:08] WARN Death Note whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:29:28] WARN Death Note how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:30:03] Code Geass: 17 entries (3 series, 4 films, 0 upcoming)
-[14/12/2026, 10:30:12] WARN Code Geass watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:30:29] WARN Code Geass where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:30:53] WARN Code Geass beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:31:09] WARN Code Geass whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:31:30] WARN Code Geass how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:31:30] Monster: 1 entries (1 series, 0 films, 0 upcoming)
-[14/12/2026, 10:31:44] WARN Monster watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:32:01] WARN Monster where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:32:19] WARN Monster beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:32:39] WARN Monster whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:32:59] WARN Monster how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:33:12] One-Punch Man: 7 entries (3 series, 0 films, 1 upcoming)
-[14/12/2026, 10:33:26] WARN One-Punch Man watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:33:34] WARN One-Punch Man where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:33:47] WARN One-Punch Man beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:33:59] WARN One-Punch Man whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:34:20] WARN One-Punch Man how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:34:31] Spy x Family: 6 entries (4 series, 1 films, 1 upcoming)
-[14/12/2026, 10:34:47] WARN Spy x Family watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:35:04] WARN Spy x Family where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:35:17] WARN Spy x Family beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:35:29] WARN Spy x Family whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:35:45] WARN Spy x Family how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:36:35] Gintama: 24 entries (9 series, 8 films, 0 upcoming)
-[14/12/2026, 10:37:00] WARN Gintama watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:37:23] WARN Gintama where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:37:42] WARN Gintama beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:38:04] WARN Gintama whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:38:23] WARN Gintama how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:38:47] Bleach: 12 entries (5 series, 4 films, 0 upcoming)
-[14/12/2026, 10:39:12] WARN Bleach watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:39:25] WARN Bleach where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:39:33] WARN Bleach beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:39:41] WARN Bleach whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:39:55] WARN Bleach how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:40:11] Hunter x Hunter: 8 entries (2 series, 2 films, 0 upcoming)
-[14/12/2026, 10:40:32] WARN Hunter x Hunter watch-order failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:40:47] WARN Hunter x Hunter where-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:41:03] WARN Hunter x Hunter beginners-guide failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:41:18] WARN Hunter x Hunter whats-next failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:41:26] WARN Hunter x Hunter how-long-to-watch failed: LLM failed: Unexpected end of JSON input
-[14/12/2026, 10:41:26] Guides: 0 published or updated, 75 failed
+Task: collect-and-publish
+[14/12/2026, 12:17:53] Anime News Network: 0 new of 15 recent
+[14/12/2026, 12:17:53] Crunchyroll News: 0 new of 15 recent
+[14/12/2026, 12:17:54] MyAnimeList News: 1 new of 9 recent
+[14/12/2026, 12:17:54] Anime Corner: 2 new of 7 recent
+[14/12/2026, 12:17:55] Anime UK News: unchanged
+[14/12/2026, 12:17:56] Collect done: 3 new headlines
+[14/12/2026, 12:17:57] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
+[14/12/2026, 12:17:57] Free AI models available: meta/muse-ember-1.1:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free
+[14/12/2026, 12:18:18] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[14/12/2026, 12:18:18] WARN Free model z-ai/glm-5.3:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[14/12/2026, 12:18:18] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
+[14/12/2026, 12:18:19] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[14/12/2026, 12:18:19] WARN Free model nvidia/nemotron-3-ultra-550b-a55b:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[14/12/2026, 12:18:19] WARN Draft failed for "One Piece Collection 33 Review": LLM failed: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+[14/12/2026, 12:18:37] WARN Draft failed for "Walking Home with You Reveals Teaser Visual, Trailer, Main Cast and Staff": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:18:52] WARN Draft failed for "'Houkago Kitaku Biyori' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Premiere": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:19:02] WARN Draft failed for "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Unveils Supporting Cast Pair": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:19:25] WARN Draft failed for "Anjo the Mischievous Gal Anime Adaptation Announced": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:19:44] WARN Draft failed for "TYPE-MOON Project New Year's Eve Special 2026 Announces Guests for December 31 Broadcast": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:20:04] WARN Draft failed for "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:20:20] WARN Draft failed for "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:20:37] WARN Draft failed for "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:20:56] WARN Draft failed for "Ramen Akaneko Season 2 Anime Adds Two New Cast Members": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:21:14] WARN Draft failed for "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:21:33] WARN Draft failed for "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:21:47] WARN Draft failed for "A Girl & Her Guard Dog Manga Resumes on January 13": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:22:03] WARN Draft failed for "Experience the World of Detective Conan at Universal Studios Japan in 2027": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:22:25] WARN Draft failed for "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:22:42] WARN Draft failed for "Crayon Shin-chan 34th Anime Film Announced for Summer 2027": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:22:59] WARN Draft failed for "The Cat and the Dragon Season 2 Reveals New Trailer, Ending Song, Additional Cast": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:23:13] WARN Draft failed for "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:23:34] WARN Draft failed for "'Neko to Ryuu 2nd Season' Unveils Additional Cast, Ending Theme, Second Promo": LLM failed: Unexpected end of JSON input
+[14/12/2026, 12:23:34] Draft done: 0 new articles
+[14/12/2026, 12:23:36] Articles in the database: 112 draft, 381 published
+[14/12/2026, 12:23:36] Publish: the live site is up to date (built 2026-12-14T02:25:44.512Z)
 ```
