@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-13T15:11:33Z
-- Commit: 9ba6640
-- Run: https://github.com/Matanza00/anime.support/actions/runs/49125061728
+- When: 2026-12-14T00:24:42Z
+- Commit: 6eb6319
+- Run: https://github.com/Matanza00/anime.support/actions/runs/49184025889
 
 ```
 + /anime/the-days-of-diamond/__next._tree.txt
@@ -24,12 +24,12 @@
 + /anime/nisemono-no-renkinjutsushi/__next._tree.txt
 + /anime/the-bugle-call-song-of-war/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4248 assets
-Uploaded 2000 of 4248 assets
-Uploaded 3000 of 4248 assets
-Uploaded 3430 of 4248 assets
-Uploaded 4248 of 4248 assets
-✨ Success! Uploaded 4248 files (3226 already uploaded) (10.88 sec)
+Uploaded 1000 of 4267 assets
+Uploaded 2000 of 4267 assets
+Uploaded 3000 of 4267 assets
+Uploaded 3443 of 4267 assets
+Uploaded 4267 of 4267 assets
+✨ Success! Uploaded 4267 files (3231 already uploaded) (10.60 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (16.35 sec)
-Deployed anime-support triggers (1.00 sec)
+Uploaded anime-support (17.25 sec)
+Deployed anime-support triggers (1.03 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: d95d08d2-fdc2-4668-9c4c-465475a2cabd
+Current Version ID: 5a6f029a-074a-4f37-9ec7-16a2f764436d
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 385 URLs → HTTP 200 (accepted)
+IndexNow: submitted 68 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-13T15:09:48.047Z
+Live site marked as built from content up to 2026-12-14T00:23:15.396Z
 
  ⛅️ wrangler 4.158.0 (update available 4.173.1)
 ───────────────────────────────────────────────
