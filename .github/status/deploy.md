@@ -1,11 +1,12 @@
 # Last deploy: success
 
-- When: 2026-12-15T00:26:12Z
-- Commit: 0a5ed92
-- Run: https://github.com/Matanza00/anime.support/actions/runs/49427677809
+- When: 2026-12-15T01:51:52Z
+- Commit: f21ef31
+- Run: https://github.com/Matanza00/anime.support/actions/runs/49440371362
 
 ```
-+ /anime/lian-qi-shiwan-nian/__next._tree.txt
++ /anime/jiaonang-jihua-qiji/__next._tree.txt
++ /anime/the-days-of-diamond/__next._tree.txt
 + /anime/a-good-day-to-ascend/__next._tree.txt
 + /anime/rokurou-no-daibouken/__next._tree.txt
 + /anime/ninjala-the-animation/__next._tree.txt
@@ -21,15 +22,14 @@
 + /anime/ghost-of-tsushima-legends/__next._tree.txt
 + /anime/lulumiru/__next._tree.txt
 + /anime/visual-novel/__next._tree.txt
-+ /anime/hone-dragon-no-mana-musume/__next._tree.txt
-+ /anime/megane-tokidoki-yankee-kun/__next._tree.txt
++ /anime/evangelion-shinsaku-series/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4334 assets
-Uploaded 2000 of 4334 assets
-Uploaded 3000 of 4334 assets
-Uploaded 3851 of 4334 assets
-Uploaded 4334 of 4334 assets
-✨ Success! Uploaded 4334 files (3276 already uploaded) (15.40 sec)
+Uploaded 1000 of 4352 assets
+Uploaded 2000 of 4352 assets
+Uploaded 3000 of 4352 assets
+Uploaded 3493 of 4352 assets
+Uploaded 4352 of 4352 assets
+✨ Success! Uploaded 4352 files (3294 already uploaded) (14.21 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (21.27 sec)
-Deployed anime-support triggers (2.30 sec)
+Uploaded anime-support (19.90 sec)
+Deployed anime-support triggers (1.04 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 7415f82a-32bb-47ce-879f-4079b84cb84c
+Current Version ID: 05d3c287-6011-4483-adb2-1967c6a3b607
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 70 URLs → HTTP 200 (accepted)
+IndexNow: submitted 460 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-15T00:23:49.300Z
+Live site marked as built from content up to 2026-12-15T01:50:13.011Z
 
  ⛅️ wrangler 4.158.0 (update available 4.173.1)
 ───────────────────────────────────────────────
