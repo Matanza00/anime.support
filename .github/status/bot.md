@@ -1,81 +1,31 @@
 # Last bot run: success
 
-- When: 2026-12-15T22:30:31Z
+- When: 2026-12-16T00:24:11Z
 - Trigger: workflow_dispatch
-- Run: https://github.com/Matanza00/anime.support/actions/runs/49661415431
+- Run: https://github.com/Matanza00/anime.support/actions/runs/49681968856
 
 ```
 Task: collect-and-publish
-[15/12/2026, 22:17:49] Anime News Network: 3 new of 53 recent
-[15/12/2026, 22:17:49] Crunchyroll News: 0 new of 25 recent
-[15/12/2026, 22:17:50] MyAnimeList News: 0 new of 8 recent
-[15/12/2026, 22:17:50] Anime Corner: unchanged
-[15/12/2026, 22:17:51] Anime UK News: unchanged
-[15/12/2026, 22:17:52] Collect done: 3 new headlines
-[15/12/2026, 22:17:53] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
-[15/12/2026, 22:17:53] Free AI models available: meta/muse-ember-1.1:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free
-[15/12/2026, 22:18:04] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[15/12/2026, 22:18:05] WARN Free model z-ai/glm-5.3:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[15/12/2026, 22:18:05] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
-[15/12/2026, 22:18:06] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[15/12/2026, 22:18:06] WARN Free model nvidia/nemotron-3-ultra-550b-a55b:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[15/12/2026, 22:18:06] WARN Draft failed for "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki Game Launches on iOS, Android in Spring 2027": LLM failed: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-[15/12/2026, 22:18:25] WARN Draft failed for "Firefly Wedding ‒ Episode 10": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:18:40] WARN Draft failed for "Crunchyroll Announces Release Schedule for Winter 2027 Season": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:18:46] Skipped "Overgeared ‒ Episode 12": pure opinion piece
-[15/12/2026, 22:19:00] WARN Draft failed for "Sakamoto Days Creator Draws Ichigo, Deku, Asta and Yuji for New Shonen Jump Battle Manga Award": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:19:13] WARN Draft failed for "Chiikawa the Movie: The Secret of the Mermaid Island Heads to North American Theaters in April 2027": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:19:25] WARN Draft failed for "Heavily Armed High School Girls Reveals Main Trailer, Visual, Cast and April 2027 Premiere": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:19:38] WARN Draft failed for "Final Love Live! Nijigasaki High School Idol Club Anime Film Streams Main Trailer": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:19:50] WARN Draft failed for "Digimon Crest Azul Anime Announced for April 2027": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:20:02] WARN Draft failed for "Crunchyroll Winter 2027 Anime Dubs Include The Guy She Was Interested In Wasn't a Guy at All, Shangri-La Frontier Season 3 and More": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:20:14] WARN Draft failed for "Necromancer Isekai Anime Streams Teaser": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:20:30] WARN Draft failed for "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Debuts at No. 2": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:20:40] WARN Draft failed for "The Apothecary Diaries Movie Gets Anime Music Video for Kenshi Yonezu's Theme Song": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:20:52] WARN Draft failed for "Psyren ‒ Episode 8": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:21:05] WARN Draft failed for "Magical Girl Raising Project restart ‒ Episode 11": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:21:18] WARN Draft failed for "The Apothecary Diaries Season 3, Episode 11 Recap, “The Banquet”": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:21:29] WARN Draft failed for "Ranma ½ Season 3 ‒ Episode 11": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:21:42] WARN Draft failed for "SPY×FAMILY Tops Oricon's Comic Ranking for November": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:21:56] WARN Draft failed for "GKIDS to Screen Chiikawa Anime Film in N. America on April 9": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:22:10] WARN Draft failed for "Romelia War Chronicle ‒ Episode 11": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:22:27] WARN Draft failed for "'Bai Ri Cheng Wang' Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:22:42] WARN Draft failed for "EXCLUSIVE: Art of Manga Exhibition Makes Southern California Debut at The Broad in May 2027": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:22:52] WARN Draft failed for "#I'm Looking For a Zombie ‒ Episode 10": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:23:06] WARN Draft failed for "The Walking Dead Gets Anime Series Set in Tokyo, Two Seasons Ordered by AMC": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:23:21] WARN Draft failed for "Kia Asamiya Announces 40th Anniversary Art Exhibition": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:23:34] WARN Draft failed for "HarperCollins' KAZÉ Manga Imprint to Release Iori Tamaki's Narnia Manga": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:23:45] WARN Draft failed for "Walking Home with You Anime Reveals Teaser Trailer, Main Cast, Staff": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:23:57] WARN Draft failed for "Former Shueisha Editor Shihei Lin's Company to Launch Manga Platform 6B": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:24:14] WARN Draft failed for "HAIKYU!!: VS The Little Giant Anime Film Goes Sky High in New Visual": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:24:29] WARN Draft failed for "Haikyu!! Movie 2 Reveals New Teaser Visual Featuring Karasuno and Kamomedai Ahead of Jump Festa 2027": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:24:40] WARN Draft failed for "Gundam Manga Artist Kazuhisa Kondō Dies at 67": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:24:58] WARN Draft failed for "'Juuheisou-gata Joshikousei' Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:25:12] WARN Draft failed for "New 'Digimon' TV Anime 'Digimon Ao no Akashi' Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:25:28] WARN Draft failed for "Japanese Magician Mr. Maric to Make a Guest Voice Appearance in A Returner's Magic Should Be Special Season 2 Anime": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:25:42] WARN Draft failed for "Uru Okabe Teases Yajin Game Based on Manga": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:25:54] WARN Draft failed for "Mashle: Magic and Muscles Season 3 Casts Daisuke Ono as Original Character": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:26:04] WARN Draft failed for "Sword Art Online Creator Reki Kawahara on Adapting Devils' Crest Into an Anime": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:26:21] WARN Draft failed for "K Manga Adds Downtime in the Dragon's Belly Manga": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:26:36] WARN Draft failed for "Live-Action My Noisy Roommate Series' Teaser Reveals Theme Song": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:26:50] WARN Draft failed for "Mobile Suit Gundam SEED FREEDOM ZERO Anime Film Confirms IMAX Release with New Visual": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:27:03] WARN Draft failed for "Kono Manga ga Sugoi! Editors Unveil Full List of Top 2027 Manga": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:27:18] WARN Draft failed for "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Reveals 2 New Cast Members": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:27:35] WARN Draft failed for "BRADIO Band Suspend Activities by End of 2027": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:27:48] WARN Draft failed for "Witch on the Holy Night: Part 3 Novel Tops Oricon's Light Novel Ranking for November": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:28:04] WARN Draft failed for "KOCCA Survey Reveals 72.7% of Koreans Read Webtoons at Least Once a Week": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:28:20] WARN Draft failed for "Toei Animation Teases New Digimon Anime Set at a School, Full Reveal on December 15": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:28:34] WARN Draft failed for "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:28:43] WARN Draft failed for "Magical Buffs Anime Casts Ryōta Takeuchi, Niina Nakabayashi": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:28:54] WARN Draft failed for "The World's Finest Assassin 2nd Season Anime Reveals New Video, Theme Songs, January 13 Debut": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:29:06] WARN Draft failed for "Korean TV Series Kidnap Game Gets Webtoon Adaptation": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:29:18] WARN Draft failed for "Oblivion Battery Manga Goes on Hiatus, to Return on March 4": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:29:33] WARN Draft failed for "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Unveils Supporting Cast Pair": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:29:45] WARN Draft failed for "BREAKERS Performs  Detective Conan Anime's New Opening Song": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:29:57] WARN Draft failed for "Jump Festa 2027: Full Stage Schedule, Anime Lineup and Where to Watch": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:30:13] WARN Draft failed for "Next 3 Starter Pokémon Meet All 28 Previous Starter Pokémon at Airport": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:30:30] WARN Draft failed for "Anjo the Mischievous Gal Anime Adaptation Announced": LLM failed: Unexpected end of JSON input
-[15/12/2026, 22:30:30] Draft done: 0 new articles (written with free AI models: credits are empty)
-[15/12/2026, 22:30:31] Articles in the database: 115 draft, 383 published
-[15/12/2026, 22:30:31] Publish: the live site is up to date (built 2026-12-15T20:59:00.138Z)
+[16/12/2026, 00:17:48] Anime News Network: 5 new of 57 recent
+[16/12/2026, 00:17:49] Crunchyroll News: 0 new of 25 recent
+[16/12/2026, 00:17:49] MyAnimeList News: 0 new of 8 recent
+[16/12/2026, 00:17:50] Anime Corner: unchanged
+[16/12/2026, 00:17:50] Anime UK News: unchanged
+[16/12/2026, 00:17:52] Collect done: 5 new headlines
+[16/12/2026, 00:18:03] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
+[16/12/2026, 00:18:03] Free AI models available: meta/muse-ember-1.1:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free
+[16/12/2026, 00:18:21] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Provider returned error
+[16/12/2026, 00:18:27] WARN Free model z-ai/glm-5.3:free unavailable: 429 Provider returned error
+[16/12/2026, 00:18:27] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
+[16/12/2026, 00:19:34] Official image (youtube) used for demon-slayer-mobile-kengeki-announced-for-spring-2027-launch-v7mz
+[16/12/2026, 00:19:34] Auto-published: Demon Slayer Mobile: Kengeki Announced for Spring 2027 Launch
+[16/12/2026, 00:20:52] Official image (poster) used for shueisha-launches-jump-super-battle-manga-award-with-all-star-judge-lineup-wwb2
+[16/12/2026, 00:20:52] Kept as draft (only 272 words (needs 300)): Shueisha Launches Jump Super Battle Manga Award With All-Star Judge Lineup
+[16/12/2026, 00:20:52] Drafted: Shueisha Launches Jump Super Battle Manga Award With All-Star Judge Lineup
+[16/12/2026, 00:22:17] Skipped "Firefly Wedding ‒ Episode 10": Source is an episode review/opinion piece, not a news announcement; similar episode coverage already in recent history
+[16/12/2026, 00:24:07] Official image (youtube) used for crunchyroll-unveils-winter-2027-lineup-with-50-titles-including-sekiro-and-mashl-12wd
+[16/12/2026, 00:24:08] Auto-published: Crunchyroll Unveils Winter 2027 Lineup With 50+ Titles Including Sekiro and Mashle Season 3
+[16/12/2026, 00:24:08] Draft done: 3 new articles (written with free AI models: credits are empty)
+[16/12/2026, 00:24:09] Articles in the database: 116 draft, 385 published
+[16/12/2026, 00:24:11] Deploy triggered for 2 new article(s)
 ```
