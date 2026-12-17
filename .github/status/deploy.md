@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-16T12:57:53Z
-- Commit: 5859b0e
-- Run: https://github.com/Matanza00/anime.support/actions/runs/49801110551
+- When: 2026-12-17T00:27:21Z
+- Commit: 99e321d
+- Run: https://github.com/Matanza00/anime.support/actions/runs/49939894711
 
 ```
 + /anime/azur-lane-anime-pvs/__next._tree.txt
@@ -24,12 +24,12 @@
 + /anime/ghost-of-tsushima-legends/__next._tree.txt
 + /anime/isekai-douraku-ni-akitara/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4405 assets
-Uploaded 2000 of 4405 assets
-Uploaded 3000 of 4405 assets
-Uploaded 3880 of 4405 assets
-Uploaded 4405 of 4405 assets
-✨ Success! Uploaded 4405 files (3329 already uploaded) (10.36 sec)
+Uploaded 1000 of 4428 assets
+Uploaded 2000 of 4428 assets
+Uploaded 3000 of 4428 assets
+Uploaded 3541 of 4428 assets
+Uploaded 4428 of 4428 assets
+✨ Success! Uploaded 4428 files (3336 already uploaded) (14.49 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,21 +38,21 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (16.69 sec)
-Deployed anime-support triggers (1.36 sec)
+Uploaded anime-support (20.11 sec)
+Deployed anime-support triggers (1.01 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: abdaf009-6324-4607-95d1-cd5864b8c4df
+Current Version ID: 12044206-fa6f-4cfe-97fa-fdea47dcce32
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 410 URLs → HTTP 200 (accepted)
+IndexNow: submitted 70 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-16T12:56:04.792Z
+Live site marked as built from content up to 2026-12-17T00:25:47.202Z
 
- ⛅️ wrangler 4.158.0 (update available 4.174.0)
+ ⛅️ wrangler 4.158.0 (update available 4.175.0)
 ───────────────────────────────────────────────
 🌀 Creating the secret for the Worker "anime-support"
 Cloudflare timer: on
