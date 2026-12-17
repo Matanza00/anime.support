@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-17T04:28:13Z
-- Commit: 12b9eae
-- Run: https://github.com/Matanza00/anime.support/actions/runs/49974504691
+- When: 2026-12-17T07:50:06Z
+- Commit: 91c405f
+- Run: https://github.com/Matanza00/anime.support/actions/runs/50003572189
 
 ```
 + /anime/berserk-of-gluttony/__next._tree.txt
@@ -23,13 +23,13 @@
 + /anime/oriental-martial-academy/__next._tree.txt
 + /anime/ghost-of-tsushima-legends/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4473 assets
-Uploaded 2000 of 4473 assets
-Uploaded 3000 of 4473 assets
-Uploaded 3005 of 4473 assets
-Uploaded 3574 of 4473 assets
-Uploaded 4473 of 4473 assets
-✨ Success! Uploaded 4473 files (3363 already uploaded) (13.76 sec)
+Uploaded 1000 of 4460 assets
+Uploaded 2000 of 4460 assets
+Uploaded 3000 of 4460 assets
+Uploaded 3002 of 4460 assets
+Uploaded 3899 of 4460 assets
+Uploaded 4460 of 4460 assets
+✨ Success! Uploaded 4460 files (3376 already uploaded) (11.24 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (19.64 sec)
-Deployed anime-support triggers (1.11 sec)
+Uploaded anime-support (17.26 sec)
+Deployed anime-support triggers (1.09 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 3453dfb2-a8cb-4cb1-9db6-13ff6b8b2d07
+Current Version ID: e934eb1e-dad7-4557-b998-137823f9a01f
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 479 URLs → HTTP 200 (accepted)
+IndexNow: submitted 476 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-17T04:26:35.666Z
+Live site marked as built from content up to 2026-12-17T07:48:19.722Z
 
  ⛅️ wrangler 4.158.0 (update available 4.175.0)
 ───────────────────────────────────────────────
