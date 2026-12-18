@@ -1,35 +1,35 @@
 # Last deploy: success
 
-- When: 2026-12-17T07:50:06Z
-- Commit: 91c405f
-- Run: https://github.com/Matanza00/anime.support/actions/runs/50003572189
+- When: 2026-12-18T01:50:37Z
+- Commit: 8af398b
+- Run: https://github.com/Matanza00/anime.support/actions/runs/50203208606
 
 ```
-+ /anime/berserk-of-gluttony/__next._tree.txt
-+ /anime/jiaonang-jihua-qiji/__next._tree.txt
-+ /anime/the-days-of-diamond/__next._tree.txt
-+ /anime/a-good-day-to-ascend/__next._tree.txt
-+ /anime/rokurou-no-daibouken/__next._tree.txt
-+ /anime/mononoke-shin-project/__next._tree.txt
-+ /anime/stella-sora-anime-pvs/__next._tree.txt
-+ /anime/himekishi-sama-no-himo/__next._tree.txt
-+ /anime/mukashi-wa-yokatta/__next._tree.txt
-+ /anime/not-sew-wicked-stepmom/__next._tree.txt
-+ /anime/risou-no-himo-seikatsu/__next._tree.txt
-+ /anime/yuzu-soft/__next._tree.txt
-+ /anime/noa-senpai-wa-tomodachi/__next._tree.txt
-+ /anime/di-ling-ai-shui-xin-chan/__next._tree.txt
-+ /anime/kaketa-tsuki-no-mercedes/__next._tree.txt
-+ /anime/oriental-martial-academy/__next._tree.txt
-+ /anime/ghost-of-tsushima-legends/__next._tree.txt
++ /anime/suikoden-the-anime/__next._tree.txt
++ /anime/azur-lane-anime-pvs/__next._tree.txt
++ /anime/hidan-no-aria-corto/__next._tree.txt
++ /anime/lian-qi-shiwan-nian/__next._tree.txt
++ /anime/zeikin-de-katta-hon/__next._tree.txt
++ /anime/ousama-ranking-movie/__next._tree.txt
++ /anime/houkago-kitaku-biyori/__next._tree.txt
++ /anime/soara-to-mamono-no-ie/__next._tree.txt
++ /anime/chikyuu-daisuki-kikkun/__next._tree.txt
++ /anime/kekkaishi-no-ichirinka/__next._tree.txt
++ /anime/namida-ame-to-serenade/__next._tree.txt
++ /anime/ortrans/__next._tree.txt
++ /anime/taiko-no-tatsujin-2022/__next._tree.txt
++ /anime/kaiji/__next._tree.txt
++ /anime/akane-banashi-2nd-season/__next._tree.txt
++ /anime/ixis/__next._tree.txt
++ /anime/marriagetoxin-2nd-season/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4460 assets
-Uploaded 2000 of 4460 assets
-Uploaded 3000 of 4460 assets
-Uploaded 3002 of 4460 assets
-Uploaded 3899 of 4460 assets
-Uploaded 4460 of 4460 assets
-✨ Success! Uploaded 4460 files (3376 already uploaded) (11.24 sec)
+Uploaded 1000 of 4490 assets
+Uploaded 2000 of 4490 assets
+Uploaded 3000 of 4490 assets
+Uploaded 3008 of 4490 assets
+Uploaded 3914 of 4490 assets
+Uploaded 4490 of 4490 assets
+✨ Success! Uploaded 4490 files (3388 already uploaded) (16.54 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,21 +38,21 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (17.26 sec)
-Deployed anime-support triggers (1.09 sec)
+Uploaded anime-support (25.78 sec)
+Deployed anime-support triggers (1.65 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: e934eb1e-dad7-4557-b998-137823f9a01f
+Current Version ID: af4d35a4-ba4e-428f-b75c-1c1247c31d36
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 476 URLs → HTTP 200 (accepted)
+IndexNow: submitted 421 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-17T07:48:19.722Z
+Live site marked as built from content up to 2026-12-18T01:48:36.183Z
 
- ⛅️ wrangler 4.158.0 (update available 4.175.0)
+ ⛅️ wrangler 4.158.0 (update available 4.176.0)
 ───────────────────────────────────────────────
 🌀 Creating the secret for the Worker "anime-support"
 Cloudflare timer: on
