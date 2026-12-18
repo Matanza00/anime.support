@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-18T04:29:20Z
-- Commit: 7712c9f
-- Run: https://github.com/Matanza00/anime.support/actions/runs/50223556445
+- When: 2026-12-18T07:17:15Z
+- Commit: bfa816a
+- Run: https://github.com/Matanza00/anime.support/actions/runs/50246119317
 
 ```
 + /anime/suikoden-the-anime/__next._tree.txt
@@ -23,13 +23,13 @@
 + /anime/ixis/__next._tree.txt
 + /anime/marriagetoxin-2nd-season/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4504 assets
-Uploaded 2000 of 4504 assets
-Uploaded 3000 of 4504 assets
-Uploaded 3011 of 4504 assets
-Uploaded 3920 of 4504 assets
-Uploaded 4504 of 4504 assets
-✨ Success! Uploaded 4504 files (3404 already uploaded) (15.10 sec)
+Uploaded 1000 of 4492 assets
+Uploaded 2000 of 4492 assets
+Uploaded 3000 of 4492 assets
+Uploaded 3008 of 4492 assets
+Uploaded 3914 of 4492 assets
+Uploaded 4492 of 4492 assets
+✨ Success! Uploaded 4492 files (3410 already uploaded) (13.37 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (20.91 sec)
-Deployed anime-support triggers (1.19 sec)
+Uploaded anime-support (18.73 sec)
+Deployed anime-support triggers (1.46 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 13092214-0c9d-40ab-bb36-45a7802564d3
+Current Version ID: 6e0ae7a8-ba25-4d05-b704-d1c5549a1ddd
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 480 URLs → HTTP 200 (accepted)
+IndexNow: submitted 481 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-18T04:27:16.989Z
+Live site marked as built from content up to 2026-12-18T07:15:23.891Z
 
  ⛅️ wrangler 4.158.0 (update available 4.176.0)
 ───────────────────────────────────────────────
