@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-19T01:51:00Z
-- Commit: 9c51d4f
-- Run: https://github.com/Matanza00/anime.support/actions/runs/50426835070
+- When: 2026-12-19T04:22:48Z
+- Commit: 0c44e44
+- Run: https://github.com/Matanza00/anime.support/actions/runs/50442415750
 
 ```
 + /anime/sono-mono-nochi-ni/__next._tree.txt
@@ -23,13 +23,13 @@
 + /anime/umi-ga-hashiru-end-roll/__next._tree.txt
 + /anime/i-m-looking-for-a-zombie/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4521 assets
-Uploaded 2000 of 4521 assets
-Uploaded 3000 of 4521 assets
-Uploaded 3013 of 4521 assets
-Uploaded 3604 of 4521 assets
-Uploaded 4521 of 4521 assets
-✨ Success! Uploaded 4521 files (3429 already uploaded) (12.86 sec)
+Uploaded 1000 of 4535 assets
+Uploaded 2000 of 4535 assets
+Uploaded 3000 of 4535 assets
+Uploaded 3021 of 4535 assets
+Uploaded 3940 of 4535 assets
+Uploaded 4535 of 4535 assets
+✨ Success! Uploaded 4535 files (3433 already uploaded) (8.52 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (18.08 sec)
-Deployed anime-support triggers (1.30 sec)
+Uploaded anime-support (14.00 sec)
+Deployed anime-support triggers (1.20 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 45af748c-171c-4f3f-b24b-0d68d4753dfb
+Current Version ID: 746c41a4-0b14-43c3-b78a-700f8c5ae31a
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 483 URLs → HTTP 200 (accepted)
+IndexNow: submitted 484 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-19T01:49:13.651Z
+Live site marked as built from content up to 2026-12-19T04:21:25.366Z
 
  ⛅️ wrangler 4.158.0 (update available 4.176.0)
 ───────────────────────────────────────────────
