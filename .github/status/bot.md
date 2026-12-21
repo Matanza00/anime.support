@@ -1,26 +1,34 @@
 # Last bot run: success
 
-- When: 2026-12-21T06:18:02Z
-- Trigger: workflow_dispatch
-- Run: https://github.com/Matanza00/anime.support/actions/runs/50741733289
+- When: 2026-12-21T07:56:32Z
+- Trigger: schedule
+- Run: https://github.com/Matanza00/anime.support/actions/runs/50755127845
 
 ```
-Task: collect-and-publish
-[21/12/2026, 06:17:54] Crunchyroll News: 0 new of 29 recent
-[21/12/2026, 06:17:55] MyAnimeList News: 0 new of 14 recent
-[21/12/2026, 06:17:55] Anime Corner: unchanged
-[21/12/2026, 06:17:56] Anime UK News: unchanged
-[21/12/2026, 06:17:57] Collect done: 0 new headlines
-[21/12/2026, 06:17:58] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
-[21/12/2026, 06:17:58] Free AI models available: prime-intellect/intellect-4:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free
-[21/12/2026, 06:17:59] WARN Free model prime-intellect/intellect-4:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[21/12/2026, 06:17:59] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[21/12/2026, 06:18:00] WARN Free model z-ai/glm-5.3:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[21/12/2026, 06:18:00] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
-[21/12/2026, 06:18:00] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[21/12/2026, 06:18:01] WARN Free model nvidia/nemotron-3-ultra-550b-a55b:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[21/12/2026, 06:18:01] WARN Draft failed for "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening": AI_UNAVAILABLE: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-[21/12/2026, 06:18:01] Draft done: 0 new articles
-[21/12/2026, 06:18:02] Articles in the database: 134 draft, 395 published
-[21/12/2026, 06:18:02] Publish: the live site is up to date (built 2026-12-21T01:44:01.853Z)
+Task: catalog
+[21/12/2026, 07:54:14] AniList SUMMER 2026: 145 shows
+[21/12/2026, 07:54:20] AniList FALL 2026: 122 shows
+[21/12/2026, 07:54:25] AniList WINTER 2027: 97 shows
+[21/12/2026, 07:54:33] AniList airing now: 179 shows
+[21/12/2026, 07:54:51] AniList upcoming: 400 shows
+[21/12/2026, 07:55:04] AniList dated premieres: 285 shows
+[21/12/2026, 07:55:13] AniList year 2026: 200 shows
+[21/12/2026, 07:55:22] AniList year 2025: 200 shows
+[21/12/2026, 07:55:31] AniList year 2024: 200 shows
+[21/12/2026, 07:55:35] AniList trending: 100 shows
+[21/12/2026, 07:55:57] AniList most popular: 500 shows
+[21/12/2026, 07:56:10] AniList donghua: 300 shows
+[21/12/2026, 07:56:12] AniList donghua airing: 43 shows
+[21/12/2026, 07:56:19] AniList schedule: 109 episodes in the next 8 days
+[21/12/2026, 07:56:28] Catalog: 2057 shows saved
+[21/12/2026, 07:56:29] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
+[21/12/2026, 07:56:29] Free AI models available: prime-intellect/intellect-4:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free
+[21/12/2026, 07:56:29] WARN Free model prime-intellect/intellect-4:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[21/12/2026, 07:56:30] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[21/12/2026, 07:56:30] WARN Free model z-ai/glm-5.3:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[21/12/2026, 07:56:30] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
+[21/12/2026, 07:56:31] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[21/12/2026, 07:56:32] WARN Free model nvidia/nemotron-3-ultra-550b-a55b:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[21/12/2026, 07:56:32] WARN Summary failed for SAKAMOTO DAYS Season 2: AI_UNAVAILABLE: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+[21/12/2026, 07:56:32] Catalog: 0 new overviews written
 ```
