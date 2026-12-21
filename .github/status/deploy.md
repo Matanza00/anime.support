@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-20T07:10:14Z
-- Commit: 7621582
-- Run: https://github.com/Matanza00/anime.support/actions/runs/50594514226
+- When: 2026-12-21T01:45:41Z
+- Commit: dff10f7
+- Run: https://github.com/Matanza00/anime.support/actions/runs/50709101253
 
 ```
 + /anime/rainy-day-serenade/__next._tree.txt
@@ -26,10 +26,10 @@
 Uploaded 1000 of 4525 assets
 Uploaded 2000 of 4525 assets
 Uploaded 3000 of 4525 assets
-Uploaded 3015 of 4525 assets
-Uploaded 3607 of 4525 assets
+Uploaded 3013 of 4525 assets
+Uploaded 3932 of 4525 assets
 Uploaded 4525 of 4525 assets
-✨ Success! Uploaded 4525 files (3445 already uploaded) (10.52 sec)
+✨ Success! Uploaded 4525 files (3445 already uploaded) (12.28 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (17.06 sec)
-Deployed anime-support triggers (4.34 sec)
+Uploaded anime-support (18.56 sec)
+Deployed anime-support triggers (1.29 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 3bc5f705-b4aa-4c3d-93b6-f916d0f61b26
+Current Version ID: 59963d17-9d7e-456e-8690-456b7f665077
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
 IndexNow: submitted 424 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-20T07:08:20.532Z
+Live site marked as built from content up to 2026-12-21T01:44:01.853Z
 
  ⛅️ wrangler 4.158.0 (update available 4.176.0)
 ───────────────────────────────────────────────
