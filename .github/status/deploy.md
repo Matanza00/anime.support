@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-28T01:46:04Z
-- Commit: 196ad67
-- Run: https://github.com/Matanza00/anime.support/actions/runs/52203971560
+- When: 2026-12-28T08:55:45Z
+- Commit: 9b308a4
+- Run: https://github.com/Matanza00/anime.support/actions/runs/52260337309
 
 ```
 + /anime/sono-mono-nochi-ni/__next._tree.txt
@@ -29,7 +29,7 @@ Uploaded 3000 of 4516 assets
 Uploaded 3010 of 4516 assets
 Uploaded 3599 of 4516 assets
 Uploaded 4516 of 4516 assets
-✨ Success! Uploaded 4516 files (3442 already uploaded) (13.88 sec)
+✨ Success! Uploaded 4516 files (3442 already uploaded) (13.36 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (19.96 sec)
-Deployed anime-support triggers (1.29 sec)
+Uploaded anime-support (22.19 sec)
+Deployed anime-support triggers (1.46 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 176fbff1-6988-4b46-8071-6310cf9324b4
+Current Version ID: 28ed4872-ed8a-4809-926c-fb88f09095d4
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
 IndexNow: submitted 423 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-28T01:44:11.418Z
+Live site marked as built from content up to 2026-12-28T08:54:10.615Z
 
  ⛅️ wrangler 4.158.0 (update available 4.177.0)
 ───────────────────────────────────────────────
