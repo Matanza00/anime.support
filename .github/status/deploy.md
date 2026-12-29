@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-29T01:47:09Z
-- Commit: 010f848
-- Run: https://github.com/Matanza00/anime.support/actions/runs/52427040939
+- When: 2026-12-29T02:37:34Z
+- Commit: 66aab92
+- Run: https://github.com/Matanza00/anime.support/actions/runs/52431899882
 
 ```
 + /anime/sudachi-no-maoujou/__next._tree.txt
@@ -23,13 +23,13 @@
 + /anime/umi-ga-hashiru-end-roll/__next._tree.txt
 + /anime/ixis/__next._tree.txt
    (truncating changed assets log, set `WRANGLER_LOG=debug` environment variable to see full diff)
-Uploaded 1000 of 4547 assets
-Uploaded 2000 of 4547 assets
-Uploaded 3000 of 4547 assets
-Uploaded 3010 of 4547 assets
-Uploaded 3612 of 4547 assets
-Uploaded 4547 of 4547 assets
-✨ Success! Uploaded 4547 files (3465 already uploaded) (14.58 sec)
+Uploaded 1000 of 4558 assets
+Uploaded 2000 of 4558 assets
+Uploaded 3000 of 4558 assets
+Uploaded 3015 of 4558 assets
+Uploaded 3620 of 4558 assets
+Uploaded 4558 of 4558 assets
+✨ Success! Uploaded 4558 files (3464 already uploaded) (13.69 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (20.60 sec)
-Deployed anime-support triggers (1.11 sec)
+Uploaded anime-support (20.42 sec)
+Deployed anime-support triggers (1.60 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 542e9b21-d204-4045-8a12-1e41a81bcdee
+Current Version ID: a400488e-e0b4-4f6f-99c4-8ae7796d23e6
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
-IndexNow: submitted 487 URLs → HTTP 200 (accepted)
+IndexNow: submitted 488 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-29T01:45:22.702Z
+Live site marked as built from content up to 2026-12-29T02:35:55.854Z
 
  ⛅️ wrangler 4.158.0 (update available 4.177.0)
 ───────────────────────────────────────────────
