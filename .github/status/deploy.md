@@ -1,8 +1,8 @@
 # Last deploy: success
 
-- When: 2026-12-30T01:46:04Z
-- Commit: 00ba4fa
-- Run: https://github.com/Matanza00/anime.support/actions/runs/52656559800
+- When: 2026-12-30T08:44:07Z
+- Commit: 1ea1d14
+- Run: https://github.com/Matanza00/anime.support/actions/runs/52713609450
 
 ```
 + /anime/sudachi-no-maoujou/__next._tree.txt
@@ -29,7 +29,7 @@ Uploaded 3000 of 4551 assets
 Uploaded 3014 of 4551 assets
 Uploaded 3949 of 4551 assets
 Uploaded 4551 of 4551 assets
-✨ Success! Uploaded 4551 files (3471 already uploaded) (11.94 sec)
+✨ Success! Uploaded 4551 files (3471 already uploaded) (9.78 sec)
 
 Total Upload: 65.49 KiB / gzip: 16.74 KiB
 Your Worker has access to the following bindings:
@@ -38,19 +38,19 @@ env.DB (anime-support)                   D1 Database
 env.UPLOADS (anime-support-uploads)      R2 Bucket        
 env.ASSETS                               Assets           
 
-Uploaded anime-support (19.03 sec)
-Deployed anime-support triggers (1.21 sec)
+Uploaded anime-support (14.98 sec)
+Deployed anime-support triggers (1.30 sec)
   anime.support (custom domain)
   www.anime.support (custom domain)
   schedule: 17 */2 * * *
   schedule: 41 1 * * *
   schedule: 23 22 * * SUN
-Current Version ID: 4b4496f4-385d-4b7c-96d9-d18502ae04a4
+Current Version ID: d9559c39-f46b-4092-be01-363e70fb6141
 
 Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
 IndexNow: submitted 427 URLs → HTTP 200 (accepted)
 D1 database: anime-support (51283e38-d145-4798-9098-45f14db21b9b)
-Live site marked as built from content up to 2026-12-30T01:44:10.245Z
+Live site marked as built from content up to 2026-12-30T08:42:03.366Z
 
  ⛅️ wrangler 4.158.0 (update available 4.177.0)
 ───────────────────────────────────────────────
