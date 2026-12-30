@@ -1,34 +1,27 @@
 # Last bot run: success
 
-- When: 2026-12-30T01:43:50Z
+- When: 2026-12-30T02:18:20Z
 - Trigger: workflow_dispatch
-- Run: https://github.com/Matanza00/anime.support/actions/runs/52656559800
+- Run: https://github.com/Matanza00/anime.support/actions/runs/52661575530
 
 ```
-Task: catalog
-[30/12/2026, 01:41:31] AniList SUMMER 2026: 145 shows
-[30/12/2026, 01:41:38] AniList FALL 2026: 121 shows
-[30/12/2026, 01:41:44] AniList WINTER 2027: 103 shows
-[30/12/2026, 01:41:51] AniList airing now: 141 shows
-[30/12/2026, 01:42:09] AniList upcoming: 400 shows
-[30/12/2026, 01:42:22] AniList dated premieres: 299 shows
-[30/12/2026, 01:42:31] AniList year 2026: 200 shows
-[30/12/2026, 01:42:40] AniList year 2025: 200 shows
-[30/12/2026, 01:42:48] AniList year 2024: 200 shows
-[30/12/2026, 01:42:53] AniList trending: 100 shows
-[30/12/2026, 01:43:15] AniList most popular: 500 shows
-[30/12/2026, 01:43:28] AniList donghua: 300 shows
-[30/12/2026, 01:43:30] AniList donghua airing: 44 shows
-[30/12/2026, 01:43:34] AniList schedule: 70 episodes in the next 8 days
-[30/12/2026, 01:43:46] Catalog: 2068 shows saved
-[30/12/2026, 01:43:47] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
-[30/12/2026, 01:43:47] Free AI models available: prime-intellect/intellect-4:free, particle-ai/particle-1:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free
-[30/12/2026, 01:43:47] WARN Free model prime-intellect/intellect-4:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[30/12/2026, 01:43:48] WARN Free model particle-ai/particle-1:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[30/12/2026, 01:43:48] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[30/12/2026, 01:43:49] WARN Free model z-ai/glm-5.3:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[30/12/2026, 01:43:49] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
-[30/12/2026, 01:43:50] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[30/12/2026, 01:43:50] WARN Summary failed for Haikyuu!!: VS Chiisana Kyojin: AI_UNAVAILABLE: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-[30/12/2026, 01:43:50] Catalog: 0 new overviews written
+Task: collect-and-publish
+[30/12/2026, 02:18:12] Anime News Network: 2 new of 51 recent
+[30/12/2026, 02:18:13] Crunchyroll News: 0 new of 9 recent
+[30/12/2026, 02:18:14] MyAnimeList News: 0 new of 7 recent
+[30/12/2026, 02:18:14] Anime Corner: unchanged
+[30/12/2026, 02:18:14] Anime UK News: unchanged
+[30/12/2026, 02:18:16] Collect done: 2 new headlines
+[30/12/2026, 02:18:17] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
+[30/12/2026, 02:18:17] Free AI models available: prime-intellect/intellect-4:free, particle-ai/particle-1:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free
+[30/12/2026, 02:18:17] WARN Free model prime-intellect/intellect-4:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[30/12/2026, 02:18:18] WARN Free model particle-ai/particle-1:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[30/12/2026, 02:18:18] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[30/12/2026, 02:18:19] WARN Free model z-ai/glm-5.3:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[30/12/2026, 02:18:19] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
+[30/12/2026, 02:18:19] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[30/12/2026, 02:18:19] WARN Draft failed for "Gintama: Smartphone Battle Chronicle Game Ends Service on February 24": AI_UNAVAILABLE: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+[30/12/2026, 02:18:19] Draft done: 0 new articles
+[30/12/2026, 02:18:20] Articles in the database: 135 draft, 399 published
+[30/12/2026, 02:18:20] Publish: the live site is up to date (built 2026-12-30T01:44:10.245Z)
 ```
