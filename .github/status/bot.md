@@ -1,34 +1,27 @@
 # Last bot run: success
 
-- When: 2027-01-02T08:32:01Z
-- Trigger: schedule
-- Run: https://github.com/Matanza00/anime.support/actions/runs/53272414293
+- When: 2027-01-02T10:17:54Z
+- Trigger: workflow_dispatch
+- Run: https://github.com/Matanza00/anime.support/actions/runs/53283558926
 
 ```
-Task: catalog
-[02/01/2027, 08:29:52] AniList FALL 2026: 122 shows
-[02/01/2027, 08:29:59] AniList WINTER 2027: 104 shows
-[02/01/2027, 08:30:03] AniList SPRING 2027: 56 shows
-[02/01/2027, 08:30:10] AniList airing now: 146 shows
-[02/01/2027, 08:30:27] AniList upcoming: 400 shows
-[02/01/2027, 08:30:36] AniList dated premieres: 172 shows
-[02/01/2027, 08:30:45] AniList year 2027: 186 shows
-[02/01/2027, 08:30:54] AniList year 2026: 200 shows
-[02/01/2027, 08:31:03] AniList year 2025: 200 shows
-[02/01/2027, 08:31:07] AniList trending: 100 shows
-[02/01/2027, 08:31:29] AniList most popular: 500 shows
-[02/01/2027, 08:31:42] AniList donghua: 300 shows
-[02/01/2027, 08:31:44] AniList donghua airing: 44 shows
-[02/01/2027, 08:31:51] AniList schedule: 121 episodes in the next 8 days
-[02/01/2027, 08:31:58] Catalog: 1777 shows saved
-[02/01/2027, 08:31:58] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
-[02/01/2027, 08:31:58] Free AI models available: prime-intellect/intellect-4:free, particle-ai/particle-1:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free
-[02/01/2027, 08:31:59] WARN Free model prime-intellect/intellect-4:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[02/01/2027, 08:31:59] WARN Free model particle-ai/particle-1:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[02/01/2027, 08:32:00] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[02/01/2027, 08:32:00] WARN Free model z-ai/glm-5.3:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[02/01/2027, 08:32:00] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
-[02/01/2027, 08:32:01] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
-[02/01/2027, 08:32:01] WARN Summary failed for Star Gate: AI_UNAVAILABLE: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
-[02/01/2027, 08:32:01] Catalog: 0 new overviews written
+Task: collect-and-publish
+[02/01/2027, 10:17:45] Anime News Network: 2 new of 32 recent
+[02/01/2027, 10:17:46] Crunchyroll News: 0 new of 11 recent
+[02/01/2027, 10:17:47] MyAnimeList News: 0 new of 9 recent
+[02/01/2027, 10:17:47] Anime Corner: 1 new of 17 recent
+[02/01/2027, 10:17:48] Anime UK News: 1 new of 2 recent
+[02/01/2027, 10:17:49] Collect done: 4 new headlines
+[02/01/2027, 10:17:50] WARN AI credits are empty (openai/gpt-4o-mini); switching to free models for this run. Top up at https://openrouter.ai/settings/credits
+[02/01/2027, 10:17:50] Free AI models available: prime-intellect/intellect-4:free, particle-ai/particle-1:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, scaledown/toolcall:free, nvidia/nemotron-3.5-lightning:free
+[02/01/2027, 10:17:51] WARN Free model prime-intellect/intellect-4:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[02/01/2027, 10:17:51] WARN Free model particle-ai/particle-1:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[02/01/2027, 10:17:52] WARN Free model ~z-ai/glm-latest:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[02/01/2027, 10:17:52] WARN Free model z-ai/glm-5.3:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[02/01/2027, 10:17:52] WARN Free model scaledown/toolcall:free unavailable: 400 The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice
+[02/01/2027, 10:17:53] WARN Free model nvidia/nemotron-3.5-lightning:free unavailable: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/cred
+[02/01/2027, 10:17:53] WARN Draft failed for "Voice Actress Aimi Tanaka Announces Marriage": AI_UNAVAILABLE: 429 Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit
+[02/01/2027, 10:17:53] Draft done: 0 new articles
+[02/01/2027, 10:17:54] Articles in the database: 136 draft, 399 published
+[02/01/2027, 10:17:54] Publish: the live site is up to date (built 2027-01-02T08:32:15.868Z)
 ```
